@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
-import { Image as ImageIcon, Film, Mic, Sparkles } from 'lucide-react';
+import { Image as ImageIcon, Film, Mic, Sparkles, Newspaper } from 'lucide-react';
 import ParticleBackground from '../components/ui/ParticleBackground';
 import ScanLineOverlay from '../components/ui/ScanLineOverlay';
 import NavBar from '../components/ui/NavBar';
@@ -39,6 +39,16 @@ const UserDashboardPage = () => {
       text: 'text-emerald-400',
       bg: 'bg-emerald-500/10',
       path: '/user/audio'
+    },
+    {
+      id: 'news',
+      title: 'MISINFORMATION DETECTION',
+      desc: 'Analyze fake news, misleading content, and AI-generated articles.',
+      icon: Newspaper,
+      color: 'border-orange-500/50 hover:border-orange-400',
+      text: 'text-orange-400',
+      bg: 'bg-orange-500/10',
+      path: '/user/news'
     }
   ];
 
@@ -64,7 +74,7 @@ const UserDashboardPage = () => {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
           {modules.map((mod)=>(
             <motion.div key={mod.id}
               whileHover={{scale:1.03}}

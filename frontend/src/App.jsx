@@ -16,6 +16,7 @@ import BiometricEnrollmentPage from './pages/BiometricEnrollmentPage';
 import ImageAnalysisPage from './pages/ImageAnalysisPage';
 import VideoAnalysisPage from './pages/VideoAnalysisPage';
 import AudioAnalysisPage from './pages/AudioAnalysisPage';
+import FakeNewsPage from './pages/FakeNewsPage';
 
 // Operative per-session biometric gate
 import BiometricEnrollment from './components/BiometricEnrollment';
@@ -126,12 +127,14 @@ const AppRoutes = () => (
     <Route path="/user/image"     element={<CommonRoute><ImageAnalysisPage /></CommonRoute>} />
     <Route path="/user/video"     element={<CommonRoute><VideoAnalysisPage /></CommonRoute>} />
     <Route path="/user/audio"     element={<CommonRoute><AudioAnalysisPage /></CommonRoute>} />
+    <Route path="/user/news" element={<CommonRoute><FakeNewsPage /></CommonRoute>} />
 
     {/* ── FORENSIC OPERATIVE ROUTES ── */}
     <Route path="/operative/dashboard" element={<OperativeRoute><DashboardPage /></OperativeRoute>} />
     <Route path="/operative/image"     element={<OperativeRoute><ImageAnalysisPage /></OperativeRoute>} />
     <Route path="/operative/video"     element={<OperativeRoute><VideoAnalysisPage /></OperativeRoute>} />
     <Route path="/operative/audio"     element={<OperativeRoute><AudioAnalysisPage /></OperativeRoute>} />
+    <Route path="/operative/news" element={<OperativeRoute><FakeNewsPage /></OperativeRoute>} />
 
     {/* Legacy path redirects */}
     <Route path="/dashboard" element={<Navigate to="/user/dashboard" replace />} />
